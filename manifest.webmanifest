@@ -1,1 +1,1 @@
-{"name":"Tron Readings","short_name":"Readings","start_url":"./","scope":"./","display":"standalone","background_color":"#24403d","theme_color":"#24403d","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
+{"name":"Tron Readings","short_name":"Tron Reads","start_url":"./","scope":"./","display":"standalone","background_color":"#24403d","theme_color":"#24403d","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
